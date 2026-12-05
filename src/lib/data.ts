@@ -122,7 +122,7 @@ export const PRODUCTS: Product[] = [
     price: 6.99,
     description: "Network-layer tuning to stabilize ping and cut packet jitter mid-match.",
     category: "Specialty",
-    href: "https://payhip.com/b/7SdWJ",
+    href: "https://buy.stripe.com/00wcN54i69iHgNi23aa3u0b",
   },
   {
     id: "controller-settings-binds",
