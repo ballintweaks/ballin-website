@@ -110,7 +110,28 @@ export function Hero() {
           </motion.div>
         </div>
 
+        <figure className="relative overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] my-4">
+          <Image
+            src="/performance-dashboard.png"
+            alt="Ballin Tweaks dashboard showing system usage and optimization presets"
+            width={2559}
+            height={1388}
+            sizes="(min-width: 1280px) 1232px, 100vw"
+            className="block h-auto w-full"
+          />
+          <video
+            aria-label="Ballin Tweaks performance clip"
+            src="/performance-demo.mp4"
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="pointer-events-none absolute bottom-[4%] right-[5%] block aspect-video w-[48%] rounded-md border border-accent-secondary/30 bg-black object-contain"
+          />
+        </figure>
+
         <motion.div
+          className="mx-auto w-full max-w-4xl lg:col-span-2"
           initial={{ opacity: 0, x: 40, rotateY: -8 }}
           animate={{ opacity: 1, x: 0, rotateY: 0 }}
           transition={{ duration: 1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
@@ -172,26 +193,6 @@ export function Hero() {
             </GlassCard>
           </TiltCard>
         </motion.div>
-
-        <figure className="relative overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] lg:col-span-2">
-          <Image
-            src="/performance-dashboard.png"
-            alt="Ballin Tweaks dashboard showing system usage and optimization presets"
-            width={2559}
-            height={1388}
-            sizes="(min-width: 1280px) 1232px, 100vw"
-            className="block h-auto w-full"
-          />
-          <video
-            aria-label="Ballin Tweaks performance clip"
-            src="/performance-demo.mp4"
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="pointer-events-none absolute left-[39.3%] top-[42%] block aspect-video w-[42%] -translate-x-1/2 -translate-y-1/2 rounded-md bg-black object-contain"
-          />
-        </figure>
       </div>
 
       <motion.div
