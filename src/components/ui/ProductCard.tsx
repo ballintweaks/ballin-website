@@ -35,11 +35,18 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
             />
           </div>
 
-          <div className="mb-2 flex items-start justify-between gap-3">
+          <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
             <h3 className="font-display text-lg font-semibold text-white">{product.name}</h3>
-            <span className="whitespace-nowrap font-display text-lg font-bold text-accent-secondary">
-              ${product.price.toFixed(2)}
-            </span>
+            <div className="flex shrink-0 items-baseline gap-2 whitespace-nowrap">
+              <span className="font-display text-lg font-bold text-accent-secondary">
+                <span className="sr-only">Current price </span>
+                ${product.price.toFixed(2)}
+              </span>
+              <s className="text-xs text-subtext">
+                <span className="sr-only">Former price </span>
+                ${(product.price * 2).toFixed(2)}
+              </s>
+            </div>
           </div>
 
           <p className="mb-4 flex-1 text-sm leading-relaxed text-subtext">{product.description}</p>
