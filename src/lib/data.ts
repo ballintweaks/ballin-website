@@ -47,7 +47,7 @@ export const PRODUCTS: Product[] = [
     price: 4.99,
     description: "Built for Xbox Series S/X — squeeze extra FPS headroom and cut input lag on the latest hardware.",
     category: "Console",
-    href: "https://buy.stripe.com/00w00j3e23YnfJeePWa3u02",
+    href: "https://buy.stripe.com/fZu8wPeWKgL9cx2dLSa3u0d",
   },
   {
     id: "ps5",
