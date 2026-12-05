@@ -63,7 +63,7 @@ export const PRODUCTS: Product[] = [
     price: 4.99,
     description: "Legacy PS4 & PS4 Pro tuned settings to push every last frame out of older hardware.",
     category: "Console",
-    href: "https://payhip.com/b/XvFSf",
+    href: "https://buy.stripe.com/9B67sL29Y52rgNi23aa3u04",
   },
   {
     id: "pro-tweaker",
