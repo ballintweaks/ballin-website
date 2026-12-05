@@ -36,7 +36,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "old-gen-xbox",
     name: "Old Gen Xbox",
-    price: 4.99,
+    price: 5.00,
     description: "Optimized tweak profile for Xbox One / Xbox One S & X — smoother frame pacing and tighter response.",
     category: "Console",
     href: "https://buy.stripe.com/dRmbJ17ui8eDdB6ePWa3u01",
@@ -44,7 +44,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "new-gen-xbox",
     name: "New Gen Xbox",
-    price: 4.99,
+    price: 10.00,
     description: "Built for Xbox Series S/X — squeeze extra FPS headroom and cut input lag on the latest hardware.",
     category: "Console",
     href: "https://buy.stripe.com/fZu8wPeWKgL9cx2dLSa3u0d",
@@ -52,7 +52,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "ps5",
     name: "PS5",
-    price: 4.99,
+    price: 10.00,
     description: "Full PS5 performance profile — reduced latency, cleaner motion, and locked-in consistency.",
     category: "Console",
     href: "https://buy.stripe.com/28E3cveWK3Yn2Ws5fma3u03",
@@ -60,7 +60,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "ps4",
     name: "PS4",
-    price: 4.99,
+    price: 5.00,
     description: "Legacy PS4 & PS4 Pro tuned settings to push every last frame out of older hardware.",
     category: "Console",
     href: "https://buy.stripe.com/9B67sL29Y52rgNi23aa3u04",
@@ -68,7 +68,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "pro-tweaker",
     name: "Pro Tweaker",
-    price: 9.99,
+    price: 15.00,
     description: "Our core competitive tweak pack — the exact setup ranked players use to close the gap.",
     category: "Bundle",
     href: "https://buy.stripe.com/cNiaEX29YdyXaoU0Z6a3u05",
@@ -77,7 +77,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "premium-tweaker",
     name: "Premium Tweaker",
-    price: 14.99,
+    price: 25.00,
     description: "The complete Ballin Tweaks arsenal — every optimization, every edge, in one premium package.",
     category: "Bundle",
     href: "https://buy.stripe.com/00waEX5maamL54AfU0a3u06",
@@ -87,7 +87,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "controller-tweaks",
     name: "Ballins Controller Tweaks",
-    price: 6.99,
+    price: 10.00,
     description: "Precision controller calibration for dead-zone accuracy and razor-sharp stick response.",
     category: "Specialty",
     href: "https://buy.stripe.com/aFaeVd01Q66v8gM37ea3u07",
@@ -95,7 +95,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "zero-delay-engine",
     name: "Ballins Zero Delay Engine",
-    price: 6.99,
+    price: 10.00,
     description: "Strip out hidden system latency between your input and the render pipeline.",
     category: "Specialty",
     href: "https://buy.stripe.com/3cI4gz8ym0Mb8gMdLSa3u08",
@@ -103,7 +103,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "bloom-reducer",
     name: "Ballins Bloom Reducer",
-    price: 6.99,
+    price: 8.00,
     description: "Dial down bullet bloom for tighter, more predictable shot grouping at range.",
     category: "Specialty",
     href: "https://buy.stripe.com/bJe00j6qe0Mbcx2ePWa3u09",
@@ -111,7 +111,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "shotgun-tweaks",
     name: "Shotgun Tweaks",
-    price: 6.99,
+    price: 7.00,
     description: "Close-range optimization tuned specifically for shotgun duels and box fights.",
     category: "Specialty",
     href: "https://buy.stripe.com/aFabJ129Y1QfdB60Z6a3u0a",
@@ -119,7 +119,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "ping-optimizer",
     name: "Ballins Ping Optimizer",
-    price: 6.99,
+    price: 10.00,
     description: "Network-layer tuning to stabilize ping and cut packet jitter mid-match.",
     category: "Specialty",
     href: "https://buy.stripe.com/00wcN54i69iHgNi23aa3u0b",
@@ -127,7 +127,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "controller-settings-binds",
     name: "Ballins Controller Settings + Binds",
-    price: 4.99,
+    price: 5.00,
     description: "Pro-grade sensitivity, deadzones, and button mapping ready to drop straight in.",
     category: "Settings",
     href: "https://buy.stripe.com/8x28wPaGu0Mbcx20Z6a3u0c",
@@ -135,7 +135,7 @@ export const PRODUCTS: Product[] = [
   {
     id: "kbm-settings-tweaks",
     name: "Ballins KBM Settings + Tweaks",
-    price: 4.99,
+    price: 5.00,
     description: "Keyboard & mouse configuration and sensitivity tuning built for consistent aim.",
     category: "Settings",
     href: "https://buy.stripe.com/fZu4gzeWK2Uj2WsdLSa3u00",
