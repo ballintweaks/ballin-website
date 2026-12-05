@@ -110,7 +110,14 @@ export function Hero() {
           </motion.div>
         </div>
 
-        <figure className="relative overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] my-4">
+        <motion.figure
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          custom={1}
+          className="relative my-4 overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] [container-type:inline-size]"
+        >
           <Image
             src="/performance-dashboard.png"
             alt="Ballin Tweaks dashboard showing system usage and optimization presets"
@@ -119,6 +126,11 @@ export function Hero() {
             sizes="(min-width: 1280px) 1232px, 100vw"
             className="block h-auto w-full"
           />
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 font-display font-bold leading-none text-white">
+            <AnimatedCounter value={45} suffix="%" className="absolute left-[40.15%] top-[14.1%] flex h-[2.5%] items-center bg-[#0d0d17] pr-[1cqw] text-[0.85cqw]" />
+            <AnimatedCounter value={47} suffix="%" className="absolute left-[70.2%] top-[14.1%] flex h-[2.5%] items-center bg-[#0d0d17] pr-[1cqw] text-[0.85cqw]" />
+            <AnimatedCounter value={11} className="absolute left-[84.3%] top-[31.3%] flex h-[2.2%] w-[1.8%] -translate-x-1/2 -translate-y-1/2 items-center justify-center bg-[#0d0d17] text-[1cqw] text-red-500" />
+          </div>
           <video
             aria-label="Ballin Tweaks performance clip"
             src="/performance-demo.mp4"
@@ -126,9 +138,9 @@ export function Hero() {
             muted
             loop
             playsInline
-            className="pointer-events-none absolute bottom-[4%] right-[5%] block aspect-video w-[48%] rounded-md border border-accent-secondary/30 bg-black object-contain"
+            className="pointer-events-none absolute bottom-[2.5%] left-[54%] block aspect-video w-[31%] -translate-x-1/2 rounded-md border border-accent-secondary/30 bg-black object-contain"
           />
-        </figure>
+        </motion.figure>
 
         <motion.div
           className="mx-auto w-full max-w-4xl lg:col-span-2"
