@@ -23,12 +23,12 @@ export function Products() {
   );
 
   return (
-    <section id="products" className="relative py-24 sm:py-32">
-      <section aria-labelledby="featured-products-heading" className="mx-auto max-w-4xl px-6">
-        <h2 id="featured-products-heading" className="text-center font-display text-4xl font-bold text-white sm:text-5xl">
+    <section id="products" className="relative py-14 sm:py-32">
+      <section aria-labelledby="featured-products-heading" className="mx-auto max-w-4xl px-4 sm:px-6">
+        <h2 id="featured-products-heading" className="text-center font-display text-3xl font-bold text-white sm:text-5xl">
           Featured Products
         </h2>
-        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-6">
           {FEATURED_PRODUCTS.map((product, index) => (
             <ProductCard key={product.id} product={product} index={index} />
           ))}
@@ -43,7 +43,7 @@ export function Products() {
         </div>
       </section>
 
-      <div id="all-products" className="mx-auto mt-24 max-w-7xl scroll-mt-28 px-6">
+      <div id="all-products" className="mx-auto mt-14 max-w-7xl scroll-mt-24 px-4 sm:mt-24 sm:scroll-mt-28 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <SectionTag>Products</SectionTag>
           <RevealText
@@ -51,20 +51,21 @@ export function Products() {
             text="Tweak Packs Built To Win"
             className="mx-auto mt-6 justify-center font-display text-4xl font-bold text-white sm:text-5xl"
           />
-          <p className="mt-5 text-lg text-subtext">
+          <p className="mt-3 text-base text-subtext sm:mt-5 sm:text-lg">
             Every pack is engineered, tested, and delivered instantly — pick your platform and
             start playing at your true potential.
           </p>
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center justify-center gap-2">
+        <div className="mt-7 flex flex-wrap sm:mt-12 items-center justify-center gap-2">
           {CATEGORIES.map((category) => (
             <button
               key={category}
               onClick={() => setActive(category)}
+              aria-pressed={active === category}
               data-cursor-pointer
               className={cn(
-                "relative rounded-full px-5 py-2 text-sm font-medium transition-colors duration-300",
+                "relative min-h-11 rounded-full px-4 py-2 text-sm sm:min-h-0 sm:px-5 font-medium transition-colors duration-300",
                 active === category ? "text-[#03040a]" : "glass text-subtext hover:text-white",
               )}
             >
@@ -80,7 +81,7 @@ export function Products() {
           ))}
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           <AnimatePresence mode="popLayout">
             {filtered.map((product, index) => (
               <ProductCard key={product.id} product={product} index={index} />
