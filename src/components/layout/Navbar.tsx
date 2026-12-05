@@ -42,7 +42,7 @@ export function Navbar() {
           isScrolled && "shadow-[0_8px_40px_rgba(0,168,255,0.12)]",
         )}
       >
-        <Link href="#home" className="flex items-center gap-2" data-cursor-pointer>
+        <Link href="#home" aria-label="Ballin Tweaks home" className="flex size-11 items-center justify-center" data-cursor-pointer>
           <Image
             src="/ballin-logo.jpg"
             alt=""
@@ -50,9 +50,6 @@ export function Navbar() {
             height={32}
             className="size-8 shrink-0 rounded-lg object-cover"
           />
-          <span className="font-display text-lg font-bold tracking-wide text-white">
-            BALLIN <span className="text-accent-secondary">TWEAKS</span>
-          </span>
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">
