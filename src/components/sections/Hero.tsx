@@ -172,6 +172,27 @@ export function Hero() {
             </GlassCard>
           </TiltCard>
         </motion.div>
+
+        <figure className="relative overflow-hidden rounded-2xl border border-accent-secondary/20 bg-[#080810] lg:col-span-2">
+          <Image
+            src="/performance-dashboard.png"
+            alt="Ballin Tweaks dashboard showing system usage and optimization presets"
+            width={2559}
+            height={1388}
+            sizes="(min-width: 1280px) 1232px, 100vw"
+            className="block h-auto w-full"
+          />
+          <video
+            aria-label="Ballin Tweaks performance clip"
+            src="/performance-demo.mp4"
+            autoPlay
+            muted
+            loop
+            playsInline
+            controls
+            className="block aspect-video w-full bg-black object-contain sm:absolute sm:bottom-[2%] sm:left-[54%] sm:h-[32%] sm:w-[45%] sm:-translate-x-1/2 sm:rounded-lg"
+          />
+        </figure>
       </div>
 
       <motion.div
