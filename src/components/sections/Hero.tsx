@@ -31,7 +31,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-start overflow-hidden pt-28 pb-24 lg:pt-32"
+      className="relative flex min-h-screen items-start overflow-hidden pt-20 pb-16 sm:pt-28 sm:pb-24 lg:pt-32"
     >
       <div className="absolute inset-0 opacity-70">
         <StarField />
@@ -39,9 +39,9 @@ export function Hero() {
       <AuroraBackground />
       <ParticleField count={50} />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-x-8 gap-y-8 px-6 lg:grid-cols-2 lg:gap-y-12">
+      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-x-8 gap-y-6 px-4 sm:gap-y-8 sm:px-6 lg:grid-cols-2 lg:gap-y-12">
         <motion.div variants={fadeUp} initial="hidden" animate="visible" custom={0} className="text-center lg:col-span-2">
-          <div className="mb-5 flex items-center justify-center gap-3 sm:gap-4">
+          <div className="mb-3 flex items-center justify-center sm:mb-5 gap-3 sm:gap-4">
             <Image
               src="/ballin-logo.jpg"
               alt=""
@@ -60,7 +60,7 @@ export function Hero() {
           <RevealText
             as="h1"
             text="Elevate Your Fortnite Performance"
-            className="mt-6 max-w-xl font-display text-5xl font-bold leading-[1.05] text-white sm:text-6xl"
+            className="mt-1 max-w-xl font-display text-4xl sm:mt-6 font-bold leading-[1.05] text-white sm:text-6xl"
             wordClassName="text-gradient"
             delay={0.2}
           />
@@ -70,7 +70,7 @@ export function Hero() {
             initial="hidden"
             animate="visible"
             custom={2}
-            className="mt-6 max-w-lg text-lg leading-relaxed text-subtext"
+            className="mt-4 max-w-lg text-base sm:mt-6 sm:text-lg leading-relaxed text-subtext"
           >
             Professional tweaks built for competitive Fortnite players looking for lower input
             delay, smoother gameplay, higher FPS, better aim, and maximum consistency.
@@ -81,7 +81,7 @@ export function Hero() {
             initial="hidden"
             animate="visible"
             custom={3}
-            className="mt-10 flex flex-wrap items-center gap-4"
+            className="mt-6 flex flex-wrap items-center gap-3 sm:mt-10 sm:gap-4"
           >
             <GlowButton href="#products" size="lg">
               Shop Now
@@ -96,7 +96,7 @@ export function Hero() {
             initial="hidden"
             animate="visible"
             custom={4}
-            className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-white/10 pt-6"
+            className="mt-6 grid max-w-lg grid-cols-3 gap-3 border-t border-white/10 pt-4 sm:mt-10 sm:gap-4 sm:pt-6"
           >
             {STATS.map((stat) => (
               <div key={stat.id}>
@@ -161,7 +161,7 @@ export function Hero() {
                 </div>
               </div>
 
-              <div className="space-y-6">
+              <div className="space-y-4 sm:space-y-6">
                 <AnimatedLineChart
                   label="FPS"
                   color="secondary"
@@ -197,7 +197,7 @@ export function Hero() {
       </div>
 
       <motion.div
-        className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-subtext"
+        className="absolute bottom-8 left-1/2 z-10 hidden sm:flex -translate-x-1/2 flex-col items-center gap-2 text-subtext"
         animate={{ y: [0, 8, 0] }}
         transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
       >
