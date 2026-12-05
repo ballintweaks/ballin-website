@@ -29,7 +29,7 @@ const products = new Map([
   ["controller-settings-binds", {
     product: "Ballins Controller Settings + Binds",
     path: "/download/controller-settings-binds",
-    paymentLink: "plink_1Uj91CDhI2InCixh51qfmXYz",
+    paymentLink: "plink_1Uj91CDhI2InCixh51qfmXYm",
     blobEnv: "CONTROLLER_BINDS_PRIVATE_BLOB_URL",
     filename: "Ballins Controller Settings and Binds.zip",
     message: "Your payment is confirmed. The ZIP contains both controller settings and binds clips.",
