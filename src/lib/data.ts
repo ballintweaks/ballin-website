@@ -39,7 +39,7 @@ export const PRODUCTS: Product[] = [
     price: 4.99,
     description: "Optimized tweak profile for Xbox One / Xbox One S & X — smoother frame pacing and tighter response.",
     category: "Console",
-    href: "https://payhip.com/b/wSf5t",
+    href: "https://buy.stripe.com/dRmbJ17ui8eDdB6ePWa3u01",
   },
   {
     id: "new-gen-xbox",
