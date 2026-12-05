@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FaDiscord, FaTiktok, FaYoutube, FaXTwitter } from "react-icons/fa6";
 import { SOCIAL_LINKS } from "@/lib/data";
@@ -34,9 +35,13 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Link href="#home" className="flex items-center gap-2" data-cursor-pointer>
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-accent to-accent-secondary shadow-[0_0_18px_rgba(0,168,255,0.6)]">
-                <span className="font-display text-sm font-black text-[#03040a]">B</span>
-              </span>
+              <Image
+                src="/ballin-logo.jpg"
+                alt=""
+                width={32}
+                height={32}
+                className="size-8 shrink-0 rounded-lg object-cover"
+              />
               <span className="font-display text-lg font-bold tracking-wide text-white">
                 BALLIN <span className="text-accent-secondary">TWEAKS</span>
               </span>
