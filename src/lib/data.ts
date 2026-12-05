@@ -71,7 +71,7 @@ export const PRODUCTS: Product[] = [
     price: 9.99,
     description: "Our core competitive tweak pack — the exact setup ranked players use to close the gap.",
     category: "Bundle",
-    href: "https://payhip.com/b/EViNh",
+    href: "https://buy.stripe.com/cNiaEX29YdyXaoU0Z6a3u05",
     badge: "BEST VALUE",
   },
   {
