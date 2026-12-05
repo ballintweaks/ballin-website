@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { FaDiscord } from "react-icons/fa";
 import { ChevronDown } from "lucide-react";
@@ -34,6 +35,18 @@ const dashboardGraphs = [
 
 export function Hero() {
   const reduceMotion = useReducedMotion();
+  const previewVideo = useRef<HTMLVideoElement>(null);
+  const [previewPlaying, setPreviewPlaying] = useState(false);
+  const [previewFailed, setPreviewFailed] = useState(false);
+
+  async function playPreview() {
+    try {
+      await previewVideo.current?.play();
+      setPreviewFailed(false);
+    } catch {
+      setPreviewFailed(true);
+    }
+  }
   return (
     <section
       id="home"
@@ -244,15 +257,30 @@ export function Hero() {
             <h2 id="gameplay-preview-heading" className="border-b border-white/10 px-5 py-3 font-display text-lg font-semibold text-white">
               Tweaks Preview
             </h2>
-            <video
-              aria-label="Ballin Tweaks gameplay clip"
-              src="/performance-demo.mp4"
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="pointer-events-none block aspect-video w-full bg-black object-contain"
-            />
+            <div className="relative">
+              <video
+                aria-label="Ballin Tweaks gameplay clip"
+                src="/performance-demo.mp4"
+              ref={previewVideo}
+              preload="metadata"
+              onPlaying={() => setPreviewPlaying(true)}
+              onPause={() => setPreviewPlaying(false)}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="pointer-events-none block aspect-video w-full bg-black object-contain"
+              />
+              {!previewPlaying && (
+                <button
+                  type="button"
+                  onClick={playPreview}
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border border-accent-secondary/60 bg-[#080810]/90 px-5 py-3 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-accent-secondary"
+                >
+                  {previewFailed ? "Retry video" : "Play preview"}
+                </button>
+              )}
+            </div>
           </div>
         </section>
       </div>
