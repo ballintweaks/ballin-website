@@ -80,7 +80,7 @@ export const PRODUCTS: Product[] = [
     price: 14.99,
     description: "The complete Ballin Tweaks arsenal — every optimization, every edge, in one premium package.",
     category: "Bundle",
-    href: "https://payhip.com/b/4oqLs",
+    href: "https://buy.stripe.com/00waEX5maamL54AfU0a3u06",
     popular: true,
     badge: "MOST POPULAR",
   },
