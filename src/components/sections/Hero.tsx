@@ -131,15 +131,6 @@ export function Hero() {
             <AnimatedCounter value={47} suffix="%" className="absolute left-[70.2%] top-[14.1%] flex h-[2.5%] items-center bg-[#0d0d17] pr-[1cqw] text-[0.85cqw]" />
             <AnimatedCounter value={11} className="absolute left-[84.3%] top-[31.3%] flex h-[2.2%] w-[1.8%] -translate-x-1/2 -translate-y-1/2 items-center justify-center bg-[#0d0d17] text-[1cqw] text-red-500" />
           </div>
-          <video
-            aria-label="Ballin Tweaks performance clip"
-            src="/performance-demo.mp4"
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="pointer-events-none absolute bottom-[2.5%] left-[54%] block aspect-video w-[31%] -translate-x-1/2 rounded-md border border-accent-secondary/30 bg-black object-contain"
-          />
         </motion.figure>
 
         <motion.div
@@ -205,6 +196,23 @@ export function Hero() {
             </GlassCard>
           </TiltCard>
         </motion.div>
+
+        <section aria-labelledby="gameplay-preview-heading" className="mx-auto mt-6 w-full max-w-4xl lg:col-span-2">
+          <div className="overflow-hidden rounded-2xl border border-accent-secondary/30 bg-[#080810] shadow-[0_0_36px_rgba(0,168,255,0.18)]">
+            <h2 id="gameplay-preview-heading" className="border-b border-white/10 px-5 py-3 font-display text-lg font-semibold text-white">
+              Gameplay Preview
+            </h2>
+            <video
+              aria-label="Ballin Tweaks gameplay clip"
+              src="/performance-demo.mp4"
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="pointer-events-none block aspect-video w-full bg-black object-contain"
+            />
+          </div>
+        </section>
       </div>
 
       <motion.div
