@@ -42,7 +42,11 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
             </span>
           </div>
 
-          <p className="mb-6 flex-1 text-sm leading-relaxed text-subtext">{product.description}</p>
+          <p className="mb-4 flex-1 text-sm leading-relaxed text-subtext">{product.description}</p>
+
+          <span className="mb-4 self-start rounded-md bg-accent-secondary/10 px-2.5 py-1 text-xs font-bold tracking-wide text-accent-secondary">
+            50% OFF
+          </span>
 
           <GlowButton
             href={product.href}
