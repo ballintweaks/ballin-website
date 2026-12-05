@@ -10,6 +10,10 @@ import { cn } from "@/lib/utils";
 
 const CATEGORIES = ["All", "Console", "Bundle", "Specialty", "Settings"] as const;
 
+const FEATURED_PRODUCTS = PRODUCTS.filter(
+  (product) => product.id === "pro-tweaker" || product.id === "premium-tweaker",
+);
+
 export function Products() {
   const [active, setActive] = useState<(typeof CATEGORIES)[number]>("All");
 
@@ -19,8 +23,27 @@ export function Products() {
   );
 
   return (
-    <section id="products" className="relative py-32">
-      <div className="mx-auto max-w-7xl px-6">
+    <section id="products" className="relative py-24 sm:py-32">
+      <section aria-labelledby="featured-products-heading" className="mx-auto max-w-4xl px-6">
+        <h2 id="featured-products-heading" className="text-center font-display text-4xl font-bold text-white sm:text-5xl">
+          Featured Products
+        </h2>
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
+          {FEATURED_PRODUCTS.map((product, index) => (
+            <ProductCard key={product.id} product={product} index={index} />
+          ))}
+        </div>
+        <div className="mt-8 flex justify-center">
+          <a
+            href="#all-products"
+            className="rounded-full border border-accent-secondary/40 px-6 py-3 text-sm font-semibold text-accent-secondary transition-colors hover:bg-accent-secondary/10"
+          >
+            View all products
+          </a>
+        </div>
+      </section>
+
+      <div id="all-products" className="mx-auto mt-24 max-w-7xl scroll-mt-28 px-6">
         <div className="mx-auto max-w-2xl text-center">
           <SectionTag>Products</SectionTag>
           <RevealText
