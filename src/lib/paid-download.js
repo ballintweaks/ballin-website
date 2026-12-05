@@ -6,7 +6,7 @@ const HEADERS = {
   "X-Robots-Tag": "noindex, nofollow",
 };
 
-export function createPaidDownload({ product, path, paymentLink, blobEnv, filename, contentType, message, buttonLabel }) {
+export function createPaidDownload({ product, path, paymentLink, blobEnv, filename, contentType, message, buttonLabel, downloadTimeoutMs = 8000 }) {
   function page(status, message, sessionId) {
     const form = sessionId
       ? `<form method="post" action="${path}"><input type="hidden" name="session_id" value="${sessionId}"><button type="submit">${buttonLabel}</button></form>`
@@ -81,7 +81,7 @@ export function createPaidDownload({ product, path, paymentLink, blobEnv, filena
         headers: { Authorization: `Bearer ${token}` },
         cache: "no-store",
         redirect: "error",
-        signal: AbortSignal.timeout(8000),
+        signal: AbortSignal.timeout(downloadTimeoutMs),
       });
       if (!archive.ok || !archive.body) return errorPage(503);
 
