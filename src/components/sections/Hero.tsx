@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { FaDiscord } from "react-icons/fa";
 import { ChevronDown } from "lucide-react";
 import { AuroraBackground } from "@/components/effects/AuroraBackground";
@@ -26,14 +26,7 @@ const fadeUp = {
   }),
 };
 
-const dashboardGraphs = [
-  { top: "25%", color: "#00cfff", path: "M0 30 L15 29 L30 32 L45 26 L60 27 L75 31 L90 25 L105 32 L120 30", alternate: "M0 31 L15 25 L30 28 L45 32 L60 28 L75 24 L90 32 L105 28 L120 31" },
-  { top: "30.4%", color: "#974dff", path: "M0 20 L15 28 L30 13 L45 24 L60 16 L75 30 L90 12 L105 23 L120 18", alternate: "M0 24 L15 14 L30 27 L45 12 L60 25 L75 18 L90 28 L105 14 L120 22" },
-  { top: "36.3%", color: "#00cc9b", path: "M0 18 L15 18 L30 20 L45 17 L60 18 L75 19 L90 18 L105 19 L120 17", alternate: "M0 19 L15 17 L30 18 L45 19 L60 16 L75 18 L90 20 L105 18 L120 19" },
-];
-
 export function Hero() {
-  const reduceMotion = useReducedMotion();
 
   return (
     <section
@@ -124,56 +117,18 @@ export function Hero() {
           whileInView="visible"
           viewport={{ once: true }}
           custom={1}
-          className="relative min-w-0 overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] [container-type:inline-size]"
+          className="relative min-w-0 overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)]"
         >
-          <Image
-            src="/performance-dashboard.png"
-            alt="Ballin Tweaks dashboard showing system usage and optimization presets"
-            width={2559}
-            height={1388}
-            sizes="(min-width: 1280px) 1232px, 100vw"
-            className="block h-auto w-full"
+          <video
+            aria-label="Ballin Tweaks performance preview"
+            src="/hero-performance-clip.mp4"
+            preload="auto"
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="pointer-events-none block aspect-video w-full bg-black object-contain"
           />
-          {!reduceMotion && (
-            <div aria-hidden="true" className="pointer-events-none absolute inset-0 font-display font-bold leading-none text-white">
-              {dashboardGraphs.map(({ top, color, path, alternate }, index) => (
-                <svg
-                  key={color}
-                  viewBox="0 0 120 36"
-                  preserveAspectRatio="none"
-                  style={{ top }}
-                  className="absolute left-[10.2%] h-[4.4%] w-[58.2%] bg-[#0d0d17]"
-                >
-                  <motion.path
-                    d={path}
-                    animate={{ d: [path, alternate, path] }}
-                    transition={{ duration: 3.5 + index, repeat: Infinity, ease: "easeInOut" }}
-                    fill="none"
-                    stroke={color}
-                    strokeWidth={1}
-                    vectorEffect="non-scaling-stroke"
-                  />
-                </svg>
-              ))}
-              <motion.div
-                className="absolute left-[82.1%] top-[27.3%] aspect-square w-[4.5%] rounded-full border border-red-400/70 shadow-[0_0_12px_rgba(248,113,113,0.8)]"
-                animate={{ opacity: [0.2, 0.85, 0.2], scale: [0.96, 1.06, 0.96] }}
-                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-              />
-              {[10.2, 25, 39.7, 54.5, 69.2, 84].map((left, index) => (
-                <motion.div
-                  key={left}
-                  style={{ left: `${left}%` }}
-                  className="absolute top-[55.8%] h-[7%] w-[14.4%] rounded-md border border-accent-secondary/60 bg-accent-secondary/10"
-                  animate={{ opacity: [0, 0.75, 0], y: [0, -1, 0] }}
-                  transition={{ duration: 2, delay: index * 0.25, repeat: Infinity, repeatDelay: 2 }}
-                />
-              ))}
-              <AnimatedCounter value={45} suffix="%" className="absolute left-[40.15%] top-[14.1%] flex h-[2.5%] items-center bg-[#0d0d17] pr-[1cqw] text-[0.85cqw]" />
-              <AnimatedCounter value={47} suffix="%" className="absolute left-[70.2%] top-[14.1%] flex h-[2.5%] items-center bg-[#0d0d17] pr-[1cqw] text-[0.85cqw]" />
-              <AnimatedCounter value={11} className="absolute left-[84.3%] top-[31.3%] flex h-[2.2%] w-[1.8%] -translate-x-1/2 -translate-y-1/2 items-center justify-center bg-[#0d0d17] text-[1cqw] text-red-500" />
-            </div>
-          )}
         </motion.figure>
 
         <motion.div
