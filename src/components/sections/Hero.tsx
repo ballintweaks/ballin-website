@@ -190,7 +190,7 @@ export function Hero() {
             loop
             playsInline
             controls
-            className="block aspect-video w-full bg-black object-contain sm:absolute sm:bottom-[2%] sm:left-[54%] sm:h-[32%] sm:w-[45%] sm:-translate-x-1/2 sm:rounded-lg"
+            className="absolute left-[10%] top-[23%] block h-[18%] w-[58.5%] rounded-md border border-accent-secondary/70 bg-black object-contain shadow-[0_0_18px_4px_rgba(0,168,255,0.55)] sm:rounded-lg"
           />
         </figure>
       </div>
