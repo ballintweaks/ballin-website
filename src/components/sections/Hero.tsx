@@ -177,7 +177,7 @@ export function Hero() {
         </motion.figure>
 
         <motion.div
-          className="w-full min-w-0 self-start"
+          className="mx-auto w-full min-w-0 max-w-4xl lg:col-span-2"
           initial={{ opacity: 0, x: 40, rotateY: -8 }}
           animate={{ opacity: 1, x: 0, rotateY: 0 }}
           transition={{ duration: 1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
@@ -239,24 +239,6 @@ export function Hero() {
             </GlassCard>
           </TiltCard>
         </motion.div>
-
-        <section aria-labelledby="gameplay-preview-heading" className="w-full min-w-0 self-start">
-          <div className="overflow-hidden rounded-2xl border border-accent-secondary/30 bg-[#080810] shadow-[0_0_36px_rgba(0,168,255,0.18)]">
-            <h2 id="gameplay-preview-heading" className="border-b border-white/10 px-5 py-3 font-display text-lg font-semibold text-white">
-              Tweaks Preview
-            </h2>
-            <video
-              aria-label="Ballin Tweaks gameplay clip"
-              src="/performance-demo.mp4"
-              preload="auto"
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="pointer-events-none block aspect-video w-full bg-black object-contain"
-            />
-          </div>
-        </section>
       </div>
 
       <motion.div
