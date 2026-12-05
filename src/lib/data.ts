@@ -114,7 +114,7 @@ export const PRODUCTS: Product[] = [
     price: 6.99,
     description: "Close-range optimization tuned specifically for shotgun duels and box fights.",
     category: "Specialty",
-    href: "https://payhip.com/b/jAdBD",
+    href: "https://buy.stripe.com/aFabJ129Y1QfdB60Z6a3u0a",
   },
   {
     id: "ping-optimizer",
