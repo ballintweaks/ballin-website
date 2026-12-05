@@ -173,7 +173,7 @@ export function Hero() {
           </TiltCard>
         </motion.div>
 
-        <figure className="relative overflow-hidden rounded-2xl border border-accent-secondary/20 bg-[#080810] lg:col-span-2">
+        <figure className="relative overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] lg:col-span-2">
           <Image
             src="/performance-dashboard.png"
             alt="Ballin Tweaks dashboard showing system usage and optimization presets"
@@ -189,8 +189,7 @@ export function Hero() {
             muted
             loop
             playsInline
-            controls
-            className="absolute left-[10%] top-[23%] block h-[18%] w-[58.5%] rounded-md border border-accent-secondary/70 bg-black object-contain shadow-[0_0_18px_4px_rgba(0,168,255,0.55)] sm:rounded-lg"
+            className="pointer-events-none absolute left-[9.6%] top-[22.7%] block h-[18.6%] w-[59.4%] rounded-b-md bg-black object-cover"
           />
         </figure>
       </div>
