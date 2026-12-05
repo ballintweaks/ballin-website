@@ -55,7 +55,7 @@ export const PRODUCTS: Product[] = [
     price: 4.99,
     description: "Full PS5 performance profile — reduced latency, cleaner motion, and locked-in consistency.",
     category: "Console",
-    href: "https://payhip.com/b/KkoYf",
+    href: "https://buy.stripe.com/28E3cveWK3Yn2Ws5fma3u03",
   },
   {
     id: "ps4",
