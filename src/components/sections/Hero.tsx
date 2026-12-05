@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { FaDiscord } from "react-icons/fa";
 import { ChevronDown } from "lucide-react";
@@ -40,6 +41,18 @@ export function Hero() {
       <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-16 px-6 lg:grid-cols-2 lg:gap-12">
         <div>
           <motion.div variants={fadeUp} initial="hidden" animate="visible" custom={0}>
+            <div className="mb-5 flex items-center gap-3 sm:gap-4">
+              <Image
+                src="/ballin-logo.jpg"
+                alt=""
+                width={56}
+                height={56}
+                className="size-10 shrink-0 rounded-xl object-cover sm:size-14"
+              />
+              <p className="font-display text-3xl font-bold leading-tight tracking-wide text-white sm:text-5xl">
+                Ballins <span className="text-accent-secondary">Tweaks</span>
+              </p>
+            </div>
             <SectionTag>Pro Performance Tweaks</SectionTag>
           </motion.div>
 
