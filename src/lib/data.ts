@@ -106,7 +106,7 @@ export const PRODUCTS: Product[] = [
     price: 6.99,
     description: "Dial down bullet bloom for tighter, more predictable shot grouping at range.",
     category: "Specialty",
-    href: "https://payhip.com/b/PQSrx",
+    href: "https://buy.stripe.com/bJe00j6qe0Mbcx2ePWa3u09",
   },
   {
     id: "shotgun-tweaks",
