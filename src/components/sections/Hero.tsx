@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { FaDiscord } from "react-icons/fa";
 import { ChevronDown } from "lucide-react";
@@ -35,22 +34,11 @@ const dashboardGraphs = [
 
 export function Hero() {
   const reduceMotion = useReducedMotion();
-  const previewVideo = useRef<HTMLVideoElement>(null);
-  const [previewPlaying, setPreviewPlaying] = useState(false);
-  const [previewFailed, setPreviewFailed] = useState(false);
 
-  async function playPreview() {
-    try {
-      await previewVideo.current?.play();
-      setPreviewFailed(false);
-    } catch {
-      setPreviewFailed(true);
-    }
-  }
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-start overflow-hidden pt-36 pb-20"
+      className="relative flex min-h-screen items-start overflow-hidden pt-28 pb-24 lg:pt-32"
     >
       <div className="absolute inset-0 opacity-70">
         <StarField />
@@ -58,7 +46,7 @@ export function Hero() {
       <AuroraBackground />
       <ParticleField count={50} />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-x-12 gap-y-8 px-6 lg:grid-cols-2">
+      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-x-8 gap-y-8 px-6 lg:grid-cols-2 lg:gap-y-12">
         <motion.div variants={fadeUp} initial="hidden" animate="visible" custom={0} className="text-center lg:col-span-2">
           <div className="mb-5 flex items-center justify-center gap-3 sm:gap-4">
             <Image
@@ -115,7 +103,7 @@ export function Hero() {
             initial="hidden"
             animate="visible"
             custom={4}
-            className="mt-16 grid max-w-lg grid-cols-3 gap-6 border-t border-white/10 pt-8"
+            className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-white/10 pt-6"
           >
             {STATS.map((stat) => (
               <div key={stat.id}>
@@ -136,7 +124,7 @@ export function Hero() {
           whileInView="visible"
           viewport={{ once: true }}
           custom={1}
-          className="relative my-4 overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] [container-type:inline-size]"
+          className="relative min-w-0 overflow-hidden rounded-2xl border border-accent-secondary/60 bg-[#080810] shadow-[0_0_30px_5px_rgba(0,168,255,0.42)] [container-type:inline-size]"
         >
           <Image
             src="/performance-dashboard.png"
@@ -189,7 +177,7 @@ export function Hero() {
         </motion.figure>
 
         <motion.div
-          className="mx-auto w-full max-w-4xl lg:col-span-2"
+          className="w-full min-w-0 self-start"
           initial={{ opacity: 0, x: 40, rotateY: -8 }}
           animate={{ opacity: 1, x: 0, rotateY: 0 }}
           transition={{ duration: 1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
@@ -252,35 +240,21 @@ export function Hero() {
           </TiltCard>
         </motion.div>
 
-        <section aria-labelledby="gameplay-preview-heading" className="mx-auto mt-6 w-full max-w-4xl lg:col-span-2">
+        <section aria-labelledby="gameplay-preview-heading" className="w-full min-w-0 self-start">
           <div className="overflow-hidden rounded-2xl border border-accent-secondary/30 bg-[#080810] shadow-[0_0_36px_rgba(0,168,255,0.18)]">
             <h2 id="gameplay-preview-heading" className="border-b border-white/10 px-5 py-3 font-display text-lg font-semibold text-white">
               Tweaks Preview
             </h2>
-            <div className="relative">
-              <video
-                aria-label="Ballin Tweaks gameplay clip"
-                src="/performance-demo.mp4"
-              ref={previewVideo}
-              preload="metadata"
-              onPlaying={() => setPreviewPlaying(true)}
-              onPause={() => setPreviewPlaying(false)}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="pointer-events-none block aspect-video w-full bg-black object-contain"
-              />
-              {!previewPlaying && (
-                <button
-                  type="button"
-                  onClick={playPreview}
-                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border border-accent-secondary/60 bg-[#080810]/90 px-5 py-3 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-accent-secondary"
-                >
-                  {previewFailed ? "Retry video" : "Play preview"}
-                </button>
-              )}
-            </div>
+            <video
+              aria-label="Ballin Tweaks gameplay clip"
+              src="/performance-demo.mp4"
+              preload="auto"
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="pointer-events-none block aspect-video w-full bg-black object-contain"
+            />
           </div>
         </section>
       </div>
