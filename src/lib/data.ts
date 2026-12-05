@@ -98,7 +98,7 @@ export const PRODUCTS: Product[] = [
     price: 6.99,
     description: "Strip out hidden system latency between your input and the render pipeline.",
     category: "Specialty",
-    href: "https://payhip.com/b/lDVS6",
+    href: "https://buy.stripe.com/3cI4gz8ym0Mb8gMdLSa3u08",
   },
   {
     id: "bloom-reducer",
