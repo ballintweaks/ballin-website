@@ -30,7 +30,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center overflow-hidden pt-36 pb-20"
+      className="relative flex min-h-screen items-start overflow-hidden pt-36 pb-20"
     >
       <div className="absolute inset-0 opacity-70">
         <StarField />
@@ -38,24 +38,24 @@ export function Hero() {
       <AuroraBackground />
       <ParticleField count={50} />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-16 px-6 lg:grid-cols-2 lg:gap-12">
-        <div>
-          <motion.div variants={fadeUp} initial="hidden" animate="visible" custom={0}>
-            <div className="mb-5 flex items-center gap-3 sm:gap-4">
-              <Image
-                src="/ballin-logo.jpg"
-                alt=""
-                width={56}
-                height={56}
-                className="size-10 shrink-0 rounded-xl object-cover sm:size-14"
-              />
-              <p className="font-display text-3xl font-bold leading-tight tracking-wide text-white sm:text-5xl">
-                Ballins <span className="text-accent-secondary">Tweaks</span>
-              </p>
-            </div>
-            <SectionTag>Pro Performance Tweaks</SectionTag>
-          </motion.div>
+      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-x-12 gap-y-8 px-6 lg:grid-cols-2">
+        <motion.div variants={fadeUp} initial="hidden" animate="visible" custom={0} className="text-center lg:col-span-2">
+          <div className="mb-5 flex items-center justify-center gap-3 sm:gap-4">
+            <Image
+              src="/ballin-logo.jpg"
+              alt=""
+              width={56}
+              height={56}
+              className="size-10 shrink-0 rounded-xl object-cover sm:size-14"
+            />
+            <p className="font-display text-3xl font-bold leading-tight tracking-wide text-white sm:text-5xl">
+              Ballins <span className="text-accent-secondary">Tweaks</span>
+            </p>
+          </div>
+          <SectionTag>Pro Performance Tweaks</SectionTag>
+        </motion.div>
 
+        <div>
           <RevealText
             as="h1"
             text="Elevate Your Fortnite Performance"
