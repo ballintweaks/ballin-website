@@ -138,7 +138,7 @@ export const PRODUCTS: Product[] = [
     price: 4.99,
     description: "Keyboard & mouse configuration and sensitivity tuning built for consistent aim.",
     category: "Settings",
-    href: "https://payhip.com/b/4ynET",
+    href: "https://buy.stripe.com/fZu4gzeWK2Uj2WsdLSa3u00",
   },
 ];
 
