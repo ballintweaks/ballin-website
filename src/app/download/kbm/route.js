@@ -27,7 +27,7 @@ function page(status, message, sessionId) {
 
 async function verifyCheckout(sessionId) {
   if (typeof sessionId !== "string" || !SESSION_PATTERN.test(sessionId)) return 404;
-  const key = process.env.STRIPE_KBM_READ_KEY;
+  const key = process.env.STRIPE_KBM_READ_KEY || process.env.STRIPE_SECRET_KEY;
   if (!key) return 503;
 
   try {
