@@ -10,8 +10,8 @@ import { cn } from "@/lib/utils";
 
 const CATEGORIES = ["All", "Console", "Bundle", "Specialty", "Settings"] as const;
 
-const FEATURED_PRODUCTS = PRODUCTS.filter(
-  (product) => product.id === "pro-tweaker" || product.id === "premium-tweaker",
+const FEATURED_PRODUCTS = ["premium-tweaker", "pro-tweaker"].flatMap((id) =>
+  PRODUCTS.filter((product) => product.id === id),
 );
 
 export function Products() {
