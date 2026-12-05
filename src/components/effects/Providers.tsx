@@ -27,7 +27,7 @@ function ProductNotice() {
   }, []);
 
   return (
-    <div role="status" className="pointer-events-none fixed inset-x-4 bottom-4 z-50 sm:inset-x-auto sm:left-5">
+    <div role="status" className="pointer-events-none fixed inset-x-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex justify-center">
       {visible && (
         <div className="max-w-sm rounded-xl border border-accent-secondary/30 bg-background px-4 py-3 shadow-lg">
           <p className="text-xs font-semibold text-accent-secondary">Premium Tweaker</p>
