@@ -11,7 +11,7 @@ import {
 import type { Feature, FaqItem, NavLink, Product, Review, StatItem } from "@/types";
 
 // TODO: replace with your real invite/social links before launch
-export const DISCORD_URL = "https://discord.gg/ballintweaks";
+export const DISCORD_URL = "https://discord.gg/auw27UBTj";
 export const SOCIAL_LINKS = {
   discord: DISCORD_URL,
   tiktok: "https://tiktok.com/@ballintweaks",
