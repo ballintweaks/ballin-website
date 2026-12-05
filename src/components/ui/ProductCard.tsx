@@ -21,11 +21,11 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
       <TiltCard max={6} className="h-full">
         <GlassCard
           glowBorder={product.popular}
-          className="group relative flex h-full flex-col overflow-hidden p-5 transition-colors duration-300 hover:bg-white/[0.03]"
+          className="group relative flex h-full flex-col overflow-hidden p-4 transition-colors sm:p-5 duration-300 hover:bg-white/[0.03]"
         >
           {product.badge && <Ribbon>{product.badge}</Ribbon>}
 
-          <div className="relative mb-5 aspect-[8/5] overflow-hidden rounded-2xl bg-card">
+          <div className="relative mb-3 aspect-video overflow-hidden sm:mb-5 sm:aspect-[8/5] rounded-2xl bg-card">
             <Image
               src={`/product-${product.id}.jpg`}
               alt=""
@@ -49,9 +49,9 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
             </div>
           </div>
 
-          <p className="mb-4 flex-1 text-sm leading-relaxed text-subtext">{product.description}</p>
+          <p className="mb-3 flex-1 text-sm sm:mb-4 leading-relaxed text-subtext">{product.description}</p>
 
-          <span className="mb-4 self-start rounded-md bg-accent-secondary/10 px-2.5 py-1 text-xs font-bold tracking-wide text-accent-secondary">
+          <span className="mb-3 self-start rounded-md sm:mb-4 bg-accent-secondary/10 px-2.5 py-1 text-xs font-bold tracking-wide text-accent-secondary">
             50% OFF
           </span>
 
