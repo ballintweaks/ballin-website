@@ -11,7 +11,7 @@ export const { GET, POST } = createPaidDownload({
   blobEnv: "PREMIUM_TWEAKER_PRIVATE_BLOB_URL",
   filename: "Premium Tweaks 2.zip",
   contentType: "application/zip",
-  message: "Your payment is confirmed. Download the Premium Tweaker ZIP (78 MB).",
+  message: "Your payment is confirmed. Download the Premium Tweaker ZIP (78 MB), then extract it on your PC.",
   buttonLabel: "Download ZIP",
   downloadTimeoutMs: 240000,
 });
