@@ -130,7 +130,7 @@ export const PRODUCTS: Product[] = [
     price: 4.99,
     description: "Pro-grade sensitivity, deadzones, and button mapping ready to drop straight in.",
     category: "Settings",
-    href: "https://payhip.com/b/tl32j",
+    href: "https://buy.stripe.com/8x28wPaGu0Mbcx20Z6a3u0c",
   },
   {
     id: "kbm-settings-tweaks",
