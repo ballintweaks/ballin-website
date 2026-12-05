@@ -90,7 +90,7 @@ export const PRODUCTS: Product[] = [
     price: 6.99,
     description: "Precision controller calibration for dead-zone accuracy and razor-sharp stick response.",
     category: "Specialty",
-    href: "https://payhip.com/b/Kp1I5",
+    href: "https://buy.stripe.com/aFaeVd01Q66v8gM37ea3u07",
   },
   {
     id: "zero-delay-engine",
