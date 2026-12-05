@@ -189,7 +189,7 @@ export function Hero() {
             muted
             loop
             playsInline
-            className="pointer-events-none absolute left-[54%] top-1/2 block aspect-video w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-md bg-black object-contain"
+            className="pointer-events-none absolute left-[39.3%] top-[42%] block aspect-video w-[42%] -translate-x-1/2 -translate-y-1/2 rounded-md bg-black object-contain"
           />
         </figure>
       </div>
