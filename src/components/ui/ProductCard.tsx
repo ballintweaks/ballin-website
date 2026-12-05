@@ -1,23 +1,15 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Gamepad2, Layers, Settings2, Target } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { TiltCard } from "@/components/ui/TiltCard";
 import { GlowButton } from "@/components/ui/GlowButton";
 import { Ribbon } from "@/components/ui/Ribbon";
 import type { Product } from "@/types";
 
-const CATEGORY_ICON: Record<string, typeof Gamepad2> = {
-  Console: Gamepad2,
-  Bundle: Layers,
-  Specialty: Target,
-  Settings: Settings2,
-};
-
 export function ProductCard({ product, index }: { product: Product; index: number }) {
-  const Icon = CATEGORY_ICON[product.category] ?? Gamepad2;
-
   return (
     <motion.div
       initial={{ opacity: 0, y: 32 }}
@@ -33,10 +25,14 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
         >
           {product.badge && <Ribbon>{product.badge}</Ribbon>}
 
-          <div className="relative mb-5 flex h-36 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-card-hover via-card to-background">
-            <div className="absolute inset-0 bg-grid opacity-40" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,168,255,0.25),transparent_70%)] transition-transform duration-500 group-hover:scale-125" />
-            <Icon className="relative z-10 size-12 text-accent-secondary/80 transition-transform duration-500 group-hover:scale-110" />
+          <div className="relative mb-5 aspect-[8/5] overflow-hidden rounded-2xl bg-card">
+            <Image
+              src={`/product-${product.id}.jpg`}
+              alt=""
+              fill
+              sizes="(min-width: 1280px) 353px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+              className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
+            />
           </div>
 
           <div className="mb-2 flex items-start justify-between gap-3">
