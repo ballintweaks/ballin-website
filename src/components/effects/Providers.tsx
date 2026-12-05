@@ -30,7 +30,9 @@ function ProductNotice() {
     <div role="status" className="pointer-events-none fixed inset-x-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex justify-center">
       {visible && (
         <div className="max-w-sm rounded-xl border border-accent-secondary/30 bg-background px-4 py-3 shadow-lg">
-          <p className="text-xs font-semibold text-accent-secondary">Trevor bought Ballins Premium Tweaker</p>
+          <p className="text-sm font-semibold text-accent-secondary sm:text-base">
+            Trevor bought Ballins Premium Tweaker for $20.00
+          </p>
         </div>
       )}
     </div>
